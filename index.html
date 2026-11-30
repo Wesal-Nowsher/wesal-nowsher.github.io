@@ -110,6 +110,16 @@ nav{margin-top:auto;padding-top:1.25rem;border-top:1px solid var(--border)}
 .proj-wide .proj-body{display:flex;gap:1.25rem;align-items:flex-start}
 .proj-wide .proj-main{flex:1}
 
+.proj-locked{display:flex;align-items:center;gap:5px;margin-top:.55rem;padding-top:.5rem;border-top:1px dashed var(--border);font-size:10.5px;font-weight:600;color:var(--hint);letter-spacing:.01em}
+.lock-ico{font-size:10px}
+.sec-divider{height:1px;background:var(--border);margin:2.5rem 0 2rem}
+.access-note{display:flex;gap:.75rem;align-items:flex-start;background:rgba(124,108,252,.07);border:1px solid rgba(124,108,252,.25);border-radius:12px;padding:.85rem 1rem;margin-bottom:1.4rem}
+.access-ico{font-size:15px;line-height:1.3}
+.access-title{font-size:12.5px;font-weight:700;color:#fff;margin-bottom:.25rem}
+.access-body{font-size:12px;color:var(--muted);line-height:1.6}
+.access-body a{color:var(--accent3);text-decoration:none;border-bottom:1px solid rgba(45,212,191,.35)}
+.access-body a:hover{color:#fff}
+
 /* GITHUB */
 .gh-wrap{background:rgba(13,13,20,.88);border:1px solid var(--border);border-radius:14px;padding:1.25rem}
 .gh-grid{display:grid;grid-template-columns:repeat(52,1fr);gap:2px;margin:.6rem 0}
@@ -346,6 +356,330 @@ nav{margin-top:auto;padding-top:1.25rem;border-top:1px solid var(--border)}
               <div class="proj-desc">Full-scale tech agency website — multi-service architecture, clear conversion paths, polished product that speaks for itself. One of my most comprehensive builds.</div>
               <div class="proj-url">ladstech.com</div>
             </div>
+          </div>
+        </a>
+
+      </div>
+
+      <div class="sec-divider"></div>
+      <div class="sec-label">Client Applications</div>
+      <h2 class="sec-title">Shipped &amp; Running</h2>
+      <p class="sec-sub">Production web applications built and deployed for clients - service platforms, booking systems, portals, storefronts and internal tools. Front ends are open to browse.</p>
+      <div class="access-note">
+        <span class="access-ico">🔑</span>
+        <div>
+          <div class="access-title">Admin dashboards are access-controlled</div>
+          <div class="access-body">Cards marked with a lock have a private admin panel behind them. Credentials are never published here - <a href="mailto:wesalnowsher@outlook.com?subject=Portfolio%20admin%20access%20request">request access by email</a> or <a href="https://wa.me/923156818008" target="_blank" rel="noopener">over WhatsApp</a> and I'll grant a walkthrough or temporary login.</div>
+        </div>
+      </div>
+      <div class="projects-grid">
+
+        <a class="project-card" href="https://instandroidapp-new.vercel.app/" target="_blank" rel="noopener">
+          <div class="proj-accent" style="background:linear-gradient(90deg,#7c6cfc,#2dd4bf)"></div>
+          <div class="proj-body">
+            <div class="proj-header"><span class="proj-tag">Automation</span><span class="proj-ext">↗</span></div>
+            <div class="proj-title">InstaScrapper</div>
+            <div class="proj-desc">Instagram data scraping tool with an Android-facing dashboard for bulk profile and post extraction.</div>
+            <div class="proj-url">instandroidapp-new.vercel.app</div>
+            <div class="proj-locked"><span class="lock-ico">🔒</span> Admin dashboard - credentials on request</div>
+          </div>
+        </a>
+
+        <a class="project-card" href="https://androidapp-admin.vercel.app/" target="_blank" rel="noopener">
+          <div class="proj-accent" style="background:linear-gradient(90deg,#f59e0b,#f87171)"></div>
+          <div class="proj-body">
+            <div class="proj-header"><span class="proj-tag">Automation</span><span class="proj-ext">↗</span></div>
+            <div class="proj-title">InstaCrawler</div>
+            <div class="proj-desc">Admin-driven Instagram crawler for scheduled collection runs and exportable datasets.</div>
+            <div class="proj-url">androidapp-admin.vercel.app</div>
+            <div class="proj-locked"><span class="lock-ico">🔒</span> Admin dashboard - credentials on request</div>
+          </div>
+        </a>
+
+        <a class="project-card" href="https://drivingschool-teal.vercel.app/" target="_blank" rel="noopener">
+          <div class="proj-accent" style="background:linear-gradient(90deg,#2dd4bf,#3b82f6)"></div>
+          <div class="proj-body">
+            <div class="proj-header"><span class="proj-tag">Booking</span><span class="proj-ext">↗</span></div>
+            <div class="proj-title">Driving School Portal</div>
+            <div class="proj-desc">Booking and lesson-management portal for a driving instructor, with student scheduling built in.</div>
+            <div class="proj-url">drivingschool-teal.vercel.app</div>
+          </div>
+        </a>
+
+        <a class="project-card" href="https://techservicess.vercel.app/" target="_blank" rel="noopener">
+          <div class="proj-accent" style="background:linear-gradient(90deg,#a78bfa,#7c6cfc)"></div>
+          <div class="proj-body">
+            <div class="proj-header"><span class="proj-tag">Services</span><span class="proj-ext">↗</span></div>
+            <div class="proj-title">Technical Services</div>
+            <div class="proj-desc">Service-company site with a full admin back office for enquiries and job tracking.</div>
+            <div class="proj-url">techservicess.vercel.app</div>
+            <div class="proj-locked"><span class="lock-ico">🔒</span> Admin dashboard - credentials on request</div>
+          </div>
+        </a>
+
+        <a class="project-card" href="https://pestcontrol-tau.vercel.app/" target="_blank" rel="noopener">
+          <div class="proj-accent" style="background:linear-gradient(90deg,#c4b5fd,#a78bfa)"></div>
+          <div class="proj-body">
+            <div class="proj-header"><span class="proj-tag">Services</span><span class="proj-ext">↗</span></div>
+            <div class="proj-title">Pest Control</div>
+            <div class="proj-desc">Lead-focused pest control platform with an admin panel for bookings and service areas.</div>
+            <div class="proj-url">pestcontrol-tau.vercel.app</div>
+            <div class="proj-locked"><span class="lock-ico">🔒</span> Admin dashboard - credentials on request</div>
+          </div>
+        </a>
+
+        <a class="project-card" href="https://taxcompany-three.vercel.app" target="_blank" rel="noopener">
+          <div class="proj-accent" style="background:linear-gradient(90deg,#38bdf8,#7c6cfc)"></div>
+          <div class="proj-body">
+            <div class="proj-header"><span class="proj-tag">Finance</span><span class="proj-ext">↗</span></div>
+            <div class="proj-title">Tax Company</div>
+            <div class="proj-desc">Tax consultancy platform with client enquiry handling and an administrative dashboard.</div>
+            <div class="proj-url">taxcompany-three.vercel.app</div>
+            <div class="proj-locked"><span class="lock-ico">🔒</span> Admin dashboard - credentials on request</div>
+          </div>
+        </a>
+
+        <a class="project-card" href="https://dubaimoverspackers.vercel.app" target="_blank" rel="noopener">
+          <div class="proj-accent" style="background:linear-gradient(90deg,#f472b6,#a78bfa)"></div>
+          <div class="proj-body">
+            <div class="proj-header"><span class="proj-tag">Logistics</span><span class="proj-ext">↗</span></div>
+            <div class="proj-title">Dubai Movers &amp; Packers</div>
+            <div class="proj-desc">Moving-company site with quote requests and an admin console for job pipelines.</div>
+            <div class="proj-url">dubaimoverspackers.vercel.app</div>
+            <div class="proj-locked"><span class="lock-ico">🔒</span> Admin dashboard - credentials on request</div>
+          </div>
+        </a>
+
+        <a class="project-card" href="https://turkish-dun.vercel.app/" target="_blank" rel="noopener">
+          <div class="proj-accent" style="background:linear-gradient(90deg,#34d399,#2dd4bf)"></div>
+          <div class="proj-body">
+            <div class="proj-header"><span class="proj-tag">Hospitality</span><span class="proj-ext">↗</span></div>
+            <div class="proj-title">Osman Bey - Turkish Restaurant</div>
+            <div class="proj-desc">Restaurant platform with menu management, reservations and a dedicated admin login.</div>
+            <div class="proj-url">turkish-dun.vercel.app</div>
+            <div class="proj-locked"><span class="lock-ico">🔒</span> Admin dashboard - credentials on request</div>
+          </div>
+        </a>
+
+        <a class="project-card" href="https://wykacore.vercel.app/" target="_blank" rel="noopener">
+          <div class="proj-accent" style="background:linear-gradient(90deg,#7c6cfc,#2dd4bf)"></div>
+          <div class="proj-body">
+            <div class="proj-header"><span class="proj-tag">Corporate</span><span class="proj-ext">↗</span></div>
+            <div class="proj-title">Wyka Core</div>
+            <div class="proj-desc">Corporate company website - clean brand presence and service architecture.</div>
+            <div class="proj-url">wykacore.vercel.app</div>
+          </div>
+        </a>
+
+        <a class="project-card" href="https://vapestore-chi.vercel.app/" target="_blank" rel="noopener">
+          <div class="proj-accent" style="background:linear-gradient(90deg,#f59e0b,#f87171)"></div>
+          <div class="proj-body">
+            <div class="proj-header"><span class="proj-tag">E-commerce</span><span class="proj-ext">↗</span></div>
+            <div class="proj-title">Vape Store</div>
+            <div class="proj-desc">E-commerce storefront with catalogue, cart and a secured admin area for inventory.</div>
+            <div class="proj-url">vapestore-chi.vercel.app</div>
+            <div class="proj-locked"><span class="lock-ico">🔒</span> Admin dashboard - credentials on request</div>
+          </div>
+        </a>
+
+        <a class="project-card" href="https://beautysalon-umber.vercel.app/" target="_blank" rel="noopener">
+          <div class="proj-accent" style="background:linear-gradient(90deg,#2dd4bf,#3b82f6)"></div>
+          <div class="proj-body">
+            <div class="proj-header"><span class="proj-tag">Booking</span><span class="proj-ext">↗</span></div>
+            <div class="proj-title">Beauty Salon</div>
+            <div class="proj-desc">Salon booking site with treatment listings and an admin panel for appointments.</div>
+            <div class="proj-url">beautysalon-umber.vercel.app</div>
+            <div class="proj-locked"><span class="lock-ico">🔒</span> Admin dashboard - credentials on request</div>
+          </div>
+        </a>
+
+        <a class="project-card" href="https://dubaihelpers.vercel.app/" target="_blank" rel="noopener">
+          <div class="proj-accent" style="background:linear-gradient(90deg,#a78bfa,#7c6cfc)"></div>
+          <div class="proj-body">
+            <div class="proj-header"><span class="proj-tag">Marketplace</span><span class="proj-ext">↗</span></div>
+            <div class="proj-title">Dubai Helpers</div>
+            <div class="proj-desc">Home-help marketplace with authenticated admin routing and staff management.</div>
+            <div class="proj-url">dubaihelpers.vercel.app</div>
+            <div class="proj-locked"><span class="lock-ico">🔒</span> Admin dashboard - credentials on request</div>
+          </div>
+        </a>
+
+        <a class="project-card" href="https://plumbing-red.vercel.app/" target="_blank" rel="noopener">
+          <div class="proj-accent" style="background:linear-gradient(90deg,#c4b5fd,#a78bfa)"></div>
+          <div class="proj-body">
+            <div class="proj-header"><span class="proj-tag">Services</span><span class="proj-ext">↗</span></div>
+            <div class="proj-title">Plumbing</div>
+            <div class="proj-desc">Plumbing services platform with callout requests and an admin dashboard.</div>
+            <div class="proj-url">plumbing-red.vercel.app</div>
+            <div class="proj-locked"><span class="lock-ico">🔒</span> Admin dashboard - credentials on request</div>
+          </div>
+        </a>
+
+        <a class="project-card" href="https://dubai-pro-services.vercel.app/" target="_blank" rel="noopener">
+          <div class="proj-accent" style="background:linear-gradient(90deg,#38bdf8,#7c6cfc)"></div>
+          <div class="proj-body">
+            <div class="proj-header"><span class="proj-tag">Services</span><span class="proj-ext">↗</span></div>
+            <div class="proj-title">Dubai Pro Services</div>
+            <div class="proj-desc">Multi-service company platform covering the full Dubai services offering.</div>
+            <div class="proj-url">dubai-pro-services.vercel.app</div>
+          </div>
+        </a>
+
+        <a class="project-card" href="https://secretssalonhaltwhistle.vercel.app/" target="_blank" rel="noopener">
+          <div class="proj-accent" style="background:linear-gradient(90deg,#f472b6,#a78bfa)"></div>
+          <div class="proj-body">
+            <div class="proj-header"><span class="proj-tag">Booking</span><span class="proj-ext">↗</span></div>
+            <div class="proj-title">Secrets Salon</div>
+            <div class="proj-desc">Salon brand site - styling, services and enquiry flow.</div>
+            <div class="proj-url">secretssalonhaltwhistle.vercel.app</div>
+          </div>
+        </a>
+
+        <a class="project-card" href="https://cleaningservicesdubai.vercel.app/" target="_blank" rel="noopener">
+          <div class="proj-accent" style="background:linear-gradient(90deg,#34d399,#2dd4bf)"></div>
+          <div class="proj-body">
+            <div class="proj-header"><span class="proj-tag">Services</span><span class="proj-ext">↗</span></div>
+            <div class="proj-title">Cleaning Services Dubai</div>
+            <div class="proj-desc">Cleaning company platform with scheduling and an admin back office.</div>
+            <div class="proj-url">cleaningservicesdubai.vercel.app</div>
+            <div class="proj-locked"><span class="lock-ico">🔒</span> Admin dashboard - credentials on request</div>
+          </div>
+        </a>
+
+        <a class="project-card" href="https://fleetlink-technologies-smc-private.vercel.app/" target="_blank" rel="noopener">
+          <div class="proj-accent" style="background:linear-gradient(90deg,#7c6cfc,#2dd4bf)"></div>
+          <div class="proj-body">
+            <div class="proj-header"><span class="proj-tag">Corporate</span><span class="proj-ext">↗</span></div>
+            <div class="proj-title">Fleetlink Technologies</div>
+            <div class="proj-desc">Fleet technology company site for an SMC-private operator.</div>
+            <div class="proj-url">fleetlink-technologies-smc-private.vercel.app</div>
+          </div>
+        </a>
+
+        <a class="project-card" href="https://yaseenkhan.vercel.app/" target="_blank" rel="noopener">
+          <div class="proj-accent" style="background:linear-gradient(90deg,#f59e0b,#f87171)"></div>
+          <div class="proj-body">
+            <div class="proj-header"><span class="proj-tag">Corporate</span><span class="proj-ext">↗</span></div>
+            <div class="proj-title">YK Global</div>
+            <div class="proj-desc">Business profile platform built for a global trading brand.</div>
+            <div class="proj-url">yaseenkhan.vercel.app</div>
+          </div>
+        </a>
+
+        <a class="project-card" href="https://visaportalsystem.vercel.app/" target="_blank" rel="noopener">
+          <div class="proj-accent" style="background:linear-gradient(90deg,#2dd4bf,#3b82f6)"></div>
+          <div class="proj-body">
+            <div class="proj-header"><span class="proj-tag">Gov / Portal</span><span class="proj-ext">↗</span></div>
+            <div class="proj-title">Visa Portal System</div>
+            <div class="proj-desc">End-to-end visa application portal with applicant accounts and an admin review console.</div>
+            <div class="proj-url">visaportalsystem.vercel.app</div>
+            <div class="proj-locked"><span class="lock-ico">🔒</span> Admin dashboard - credentials on request</div>
+          </div>
+        </a>
+
+        <a class="project-card" href="https://royalswiss.vercel.app/" target="_blank" rel="noopener">
+          <div class="proj-accent" style="background:linear-gradient(90deg,#a78bfa,#7c6cfc)"></div>
+          <div class="proj-body">
+            <div class="proj-header"><span class="proj-tag">Corporate</span><span class="proj-ext">↗</span></div>
+            <div class="proj-title">Royal Swiss</div>
+            <div class="proj-desc">Premium brand site with a polished editorial front end.</div>
+            <div class="proj-url">royalswiss.vercel.app</div>
+          </div>
+        </a>
+
+        <a class="project-card" href="https://summitofachiement.vercel.app/" target="_blank" rel="noopener">
+          <div class="proj-accent" style="background:linear-gradient(90deg,#c4b5fd,#a78bfa)"></div>
+          <div class="proj-body">
+            <div class="proj-header"><span class="proj-tag">Events</span><span class="proj-ext">↗</span></div>
+            <div class="proj-title">Summit of Achievement</div>
+            <div class="proj-desc">Awards and achievement platform with event-focused presentation.</div>
+            <div class="proj-url">summitofachiement.vercel.app</div>
+          </div>
+        </a>
+
+        <a class="project-card" href="https://companyservice-theta.vercel.app/" target="_blank" rel="noopener">
+          <div class="proj-accent" style="background:linear-gradient(90deg,#38bdf8,#7c6cfc)"></div>
+          <div class="proj-body">
+            <div class="proj-header"><span class="proj-tag">Corporate</span><span class="proj-ext">↗</span></div>
+            <div class="proj-title">Hotlinks IT Company</div>
+            <div class="proj-desc">IT services company platform with structured service offerings.</div>
+            <div class="proj-url">companyservice-theta.vercel.app</div>
+          </div>
+        </a>
+
+        <a class="project-card" href="https://visaformsystem.vercel.app/" target="_blank" rel="noopener">
+          <div class="proj-accent" style="background:linear-gradient(90deg,#f472b6,#a78bfa)"></div>
+          <div class="proj-body">
+            <div class="proj-header"><span class="proj-tag">Gov / Portal</span><span class="proj-ext">↗</span></div>
+            <div class="proj-title">Visa Form System</div>
+            <div class="proj-desc">Form-driven visa intake system with validation and an admin review dashboard.</div>
+            <div class="proj-url">visaformsystem.vercel.app</div>
+            <div class="proj-locked"><span class="lock-ico">🔒</span> Admin dashboard - credentials on request</div>
+          </div>
+        </a>
+
+        <a class="project-card" href="https://dentalclinic-eight-navy.vercel.app/" target="_blank" rel="noopener">
+          <div class="proj-accent" style="background:linear-gradient(90deg,#34d399,#2dd4bf)"></div>
+          <div class="proj-body">
+            <div class="proj-header"><span class="proj-tag">Healthcare</span><span class="proj-ext">↗</span></div>
+            <div class="proj-title">Dental Clinic</div>
+            <div class="proj-desc">Clinic platform with treatment pages, appointment booking and an admin panel.</div>
+            <div class="proj-url">dentalclinic-eight-navy.vercel.app</div>
+            <div class="proj-locked"><span class="lock-ico">🔒</span> Admin dashboard - credentials on request</div>
+          </div>
+        </a>
+
+        <a class="project-card" href="https://gardenservices.vercel.app/" target="_blank" rel="noopener">
+          <div class="proj-accent" style="background:linear-gradient(90deg,#7c6cfc,#2dd4bf)"></div>
+          <div class="proj-body">
+            <div class="proj-header"><span class="proj-tag">Services</span><span class="proj-ext">↗</span></div>
+            <div class="proj-title">Garden Services</div>
+            <div class="proj-desc">Landscaping and garden-care platform with quote capture and admin tooling.</div>
+            <div class="proj-url">gardenservices.vercel.app</div>
+            <div class="proj-locked"><span class="lock-ico">🔒</span> Admin dashboard - credentials on request</div>
+          </div>
+        </a>
+
+        <a class="project-card" href="https://cleaningserviceses.vercel.app/" target="_blank" rel="noopener">
+          <div class="proj-accent" style="background:linear-gradient(90deg,#f59e0b,#f87171)"></div>
+          <div class="proj-body">
+            <div class="proj-header"><span class="proj-tag">Services</span><span class="proj-ext">↗</span></div>
+            <div class="proj-title">UK Cleaning Services</div>
+            <div class="proj-desc">UK-market cleaning platform with a managed admin area.</div>
+            <div class="proj-url">cleaningserviceses.vercel.app</div>
+            <div class="proj-locked"><span class="lock-ico">🔒</span> Admin dashboard - credentials on request</div>
+          </div>
+        </a>
+
+        <a class="project-card" href="https://roofing-flame.vercel.app" target="_blank" rel="noopener">
+          <div class="proj-accent" style="background:linear-gradient(90deg,#2dd4bf,#3b82f6)"></div>
+          <div class="proj-body">
+            <div class="proj-header"><span class="proj-tag">Services</span><span class="proj-ext">↗</span></div>
+            <div class="proj-title">Roofing UK/US</div>
+            <div class="proj-desc">Roofing contractor platform serving UK and US markets, with admin job management.</div>
+            <div class="proj-url">roofing-flame.vercel.app</div>
+            <div class="proj-locked"><span class="lock-ico">🔒</span> Admin dashboard - credentials on request</div>
+          </div>
+        </a>
+
+        <a class="project-card" href="https://cardetailing-three.vercel.app/" target="_blank" rel="noopener">
+          <div class="proj-accent" style="background:linear-gradient(90deg,#a78bfa,#7c6cfc)"></div>
+          <div class="proj-body">
+            <div class="proj-header"><span class="proj-tag">Booking</span><span class="proj-ext">↗</span></div>
+            <div class="proj-title">Car Detailing</div>
+            <div class="proj-desc">Car detailing booking platform with package selection and an admin console.</div>
+            <div class="proj-url">cardetailing-three.vercel.app</div>
+            <div class="proj-locked"><span class="lock-ico">🔒</span> Admin dashboard - credentials on request</div>
+          </div>
+        </a>
+
+        <a class="project-card" href="https://nocandsalary.vercel.app/" target="_blank" rel="noopener">
+          <div class="proj-accent" style="background:linear-gradient(90deg,#c4b5fd,#a78bfa)"></div>
+          <div class="proj-body">
+            <div class="proj-header"><span class="proj-tag">Tooling</span><span class="proj-ext">↗</span></div>
+            <div class="proj-title">Doc Creator</div>
+            <div class="proj-desc">Document generation tool - automated salary and contract document creation.</div>
+            <div class="proj-url">nocandsalary.vercel.app</div>
           </div>
         </a>
 
